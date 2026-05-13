@@ -11,22 +11,6 @@
 - `styles.css` — 全站共用樣式
 - `main.js` — 滾動動畫與互動
 
-## 部署至 GitHub Pages
-
-1. **建立 repo**:在 GitHub 建立新 repo(public)。
-2. **上傳檔案**:把這個資料夾裡的所有檔案放到 repo 根目錄。
-3. **啟用 Pages**:
-   - 進入 repo 的 **Settings → Pages**
-   - **Source** 選 `Deploy from a branch`
-   - **Branch** 選 `main`(或 `master`),資料夾選 `/ (root)`
-   - 按 **Save**
-4. **等待部署**:約 1–2 分鐘後,網址 `https://<你的帳號>.github.io/<repo 名>/` 就會上線。
-
-### 用自訂網域(選用)
-
-在 repo 根目錄新增一個 `CNAME` 檔案,內容寫你的網域(例:`almanac.example.com`),
-然後到 DNS 服務商設定 `CNAME` 記錄指向 `<你的帳號>.github.io`。
-
 ## 設計理念
 
 - **紙質感**:奶油色背景搭配深墨色文字,加上 SVG 噪點疊加模擬宣紙紋理。
