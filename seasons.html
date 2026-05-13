@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四季專輯 — 曆 · Lì</title>
+<meta name="description" content="二十四節氣的詳細物候紀錄,依春、夏、秋、冬四季分冊整理。">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23c1452b'/%3E%3Ctext x='50' y='72' font-family='serif' font-size='72' fill='%23f1e8d6' text-anchor='middle' font-weight='600'%3E曆%3C/text%3E%3C/svg%3E">
+<style>
+  /* 季節主題色變數 */
+  #spring { --season-color: var(--spring); }
+  #summer { --season-color: var(--summer); }
+  #autumn { --season-color: var(--autumn); }
+  #winter { --season-color: var(--winter); }
+
+  .season-section {
+    padding: var(--s-7) 0;
+    border-bottom: 1px solid var(--paper-shadow);
+  }
+
+  .season-hero {
+    text-align: center;
+    padding: var(--s-7) 0 var(--s-6);
+    position: relative;
+  }
+
+  .season-hero .glyph {
+    font-family: var(--font-display-zh);
+    font-size: clamp(8rem, 18vw, 16rem);
+    font-weight: 200;
+    color: var(--season-color);
+    line-height: 1;
+    margin-bottom: var(--s-2);
+    opacity: 0.92;
+  }
+
+  .season-hero .en {
+    font-family: var(--font-display-en);
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--ink-faint);
+    letter-spacing: 0.2em;
+    margin-bottom: var(--s-3);
+  }
+
+  .season-hero .desc {
+    max-width: 560px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--ink-soft);
+  }
+
+  .season-toc {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--s-2);
+    padding: 7rem 0 var(--s-6);
+    border-bottom: 1px solid var(--paper-shadow);
+  }
+
+  .season-toc a {
+    padding: var(--s-2) var(--s-4);
+    border: 1px solid var(--ink-faint);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--font-display-zh);
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    transition: all 0.3s;
+  }
+
+  .season-toc a:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .season-toc a.spring:hover { background: var(--spring); border-color: var(--spring); }
+  .season-toc a.summer:hover { background: var(--summer); border-color: var(--summer); }
+  .season-toc a.autumn:hover { background: var(--autumn); border-color: var(--autumn); }
+  .season-toc a.winter:hover { background: var(--winter); border-color: var(--winter); }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-brand">曆 <span class="en">Lì · Almanac</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html#almanac">節氣</a></li>
+    <li><a href="article.html">特寫</a></li>
+    <li><a href="seasons.html">四季</a></li>
+    <li><a href="about.html">關於</a></li>
+  </ul>
+</nav>
+
+<!-- ============ 目錄 ============ -->
+<div class="container">
+  <div class="season-toc">
+    <a href="#spring" class="spring">春 · Spring</a>
+    <a href="#summer" class="summer">夏 · Summer</a>
+    <a href="#autumn" class="autumn">秋 · Autumn</a>
+    <a href="#winter" class="winter">冬 · Winter</a>
+  </div>
+</div>
+
+<!-- ============ 春 ============ -->
+<section class="season-section" id="spring">
+  <div class="container-narrow">
+    <div class="season-hero reveal">
+      <div class="glyph">春</div>
+      <div class="en">Chūn · Spring</div>
+      <p class="desc">
+        從立春到穀雨,六個節氣。北半球的太陽從黃經 315° 走到 30°。<br>
+        這是一段從凍土到新芽、從寒風到雷雨的時間。土地醒了、河水開了、人也開始把厚衣服一件一件褪下。
+      </p>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">01</div>
+      <div>
+        <div class="term-detail-name">立春</div>
+        <div class="term-detail-en">Lì Chūn · The Beginning of Spring · 黃經 315°</div>
+        <div class="term-detail-body">
+          <p>立春是二十四節氣的第一節。「立」是開始,「春」是生長。古人說:「立春一日,水暖三分」 ── 即便地表還凍著,地底下的溫度已經開始爬升。</p>
+          <div class="pheno">物候 ── 一候東風解凍 · 二候蟄蟲始振 · 三候魚陟負冰</div>
+          <p>東風先到,接著冬眠的蟲子在土裡翻身,最後是河裡的魚浮上來、背貼著未化盡的冰。三候像三幕劇,把「冷」一寸寸推開。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">02</div>
+      <div>
+        <div class="term-detail-name">雨水</div>
+        <div class="term-detail-en">Yǔ Shuǐ · Rain Water · 黃經 330°</div>
+        <div class="term-detail-body">
+          <p>立春之後的下一個節氣。降水形式從雪轉為雨,空氣裡的水氣突然變多 ── 那種潮濕不冷不熱,像衣服晾在屋簷下永遠帶一點半乾的觸感。</p>
+          <div class="pheno">物候 ── 一候獺祭魚 · 二候鴻雁來 · 三候草木萌動</div>
+          <p>「獺祭魚」是個很美的詞 ── 水獺捕到魚會先擺在岸邊,像在祭祀。古人觀察到這個現象,把它寫進曆書。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">03</div>
+      <div>
+        <div class="term-detail-name">驚蟄</div>
+        <div class="term-detail-en">Jīng Zhé · Awakening of Insects · 黃經 345°</div>
+        <div class="term-detail-body">
+          <p>春雷第一聲響起。蟄伏在土裡的蟲、蛇、青蛙被雷聲驚醒。這是農曆中最有戲劇性的節氣之一 ── 它假設整片大地在睡,然後被一聲雷喚醒。</p>
+          <div class="pheno">物候 ── 一候桃始華 · 二候倉庚鳴 · 三候鷹化為鳩</div>
+          <p>桃花開、黃鸝鳴。「鷹化為鳩」是古人的誤會,他們看到春天空中沒有鷹了、卻多了斑鳩,以為是同一種鳥變化形貌。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">04</div>
+      <div>
+        <div class="term-detail-name">春分</div>
+        <div class="term-detail-en">Chūn Fēn · Spring Equinox · 黃經 0°</div>
+        <div class="term-detail-body">
+          <p>晝夜均分。太陽直射赤道,北半球從這一天開始,白天比夜晚長。「分」字裡有刀,有割開的意思 ── 春天被精確地分成兩半。</p>
+          <div class="pheno">物候 ── 一候玄鳥至 · 二候雷乃發聲 · 三候始電</div>
+          <p>燕子從南方飛回北方,雷聲頻繁,雲層裡開始有閃電。春分是春天最具能量的一刻。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">05</div>
+      <div>
+        <div class="term-detail-name">清明</div>
+        <div class="term-detail-en">Qīng Míng · Pure Brightness · 黃經 15°</div>
+        <div class="term-detail-body">
+          <p>節氣裡少數同時也是節日的。「清明」二字本身就是天氣 ── 空氣明亮、視野遼遠。桐花、麥子、布穀鳥,構成這個節氣的三個主角。</p>
+          <div class="pheno">物候 ── 一候桐始華 · 二候田鼠化為鵪 · 三候虹始見</div>
+          <p>桐花開、田鼠躲入地下、彩虹出現。古人在清明掃墓,可能正是因為這時草木最盛 ── 生命最旺的時候,才有餘裕去面對死亡。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">06</div>
+      <div>
+        <div class="term-detail-name">穀雨</div>
+        <div class="term-detail-en">Gǔ Yǔ · Grain Rain · 黃經 30°</div>
+        <div class="term-detail-body">
+          <p>春天的最後一個節氣。降雨明顯增多,「雨生百穀」 ── 穀類作物在這時候最需要水。茶人最忙的時節之一 ── 雨前茶剛剛採完。</p>
+          <div class="pheno">物候 ── 一候萍始生 · 二候鳴鳩拂其羽 · 三候戴勝降於桑</div>
+          <p>水面開始長出浮萍,斑鳩抖動翅膀求偶,戴勝鳥停在桑樹上 ── 整個春天就在這些細碎的動作裡走完。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 夏 ============ -->
+<section class="season-section" id="summer">
+  <div class="container-narrow">
+    <div class="season-hero reveal">
+      <div class="glyph">夏</div>
+      <div class="en">Xià · Summer</div>
+      <p class="desc">
+        從立夏到大暑,六個節氣。太陽走過黃經 45° 到 120°。<br>
+        這是一年中最濃稠的時間 ── 白晝最長、雨水最盛、植物最忙。空氣裡是稻穗的氣味,夜裡有蛙鳴和不會涼下去的風。
+      </p>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">07</div>
+      <div>
+        <div class="term-detail-name">立夏</div>
+        <div class="term-detail-en">Lì Xià · The Beginning of Summer · 黃經 45°</div>
+        <div class="term-detail-body">
+          <p>夏天的開始。氣溫穩定地高過 22℃,植物進入快速生長期。江南有「立夏吃蛋」的習俗,小孩胸前掛著彩線編的蛋袋 ── 一種對抗暑熱的儀式。</p>
+          <div class="pheno">物候 ── 一候螻蟈鳴 · 二候蚯蚓出 · 三候王瓜生</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">08</div>
+      <div>
+        <div class="term-detail-name">小滿</div>
+        <div class="term-detail-en">Xiǎo Mǎn · Grain Buds · 黃經 60°</div>
+        <div class="term-detail-body">
+          <p>麥粒漸漸飽滿,但還沒到完全成熟。「小滿」是漢語裡少數帶著克制美學的詞 ── 滿,但不過滿。古人說:「月盈則虧,水滿則溢。」小滿,剛剛好。</p>
+          <div class="pheno">物候 ── 一候苦菜秀 · 二候靡草死 · 三候麥秋至</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">09</div>
+      <div>
+        <div class="term-detail-name">芒種</div>
+        <div class="term-detail-en">Máng Zhòng · Grain in Ear · 黃經 75°</div>
+        <div class="term-detail-body">
+          <p>有芒的麥子要趕著收,有芒的稻子要趕著種。「芒種」是農事的轉軸 ── 一邊收、一邊種,人們在田裡同時做兩件相反的事。</p>
+          <div class="pheno">物候 ── 一候螳螂生 · 二候鵙始鳴 · 三候反舌無聲</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">10</div>
+      <div>
+        <div class="term-detail-name">夏至</div>
+        <div class="term-detail-en">Xià Zhì · Summer Solstice · 黃經 90°</div>
+        <div class="term-detail-body">
+          <p>白晝最長的一天。太陽直射北回歸線。古人說:「日北至,日長之至,日影短至,故曰夏至。」這天之後,白天會一天比一天短 ── 即使夏天才剛剛開始。</p>
+          <div class="pheno">物候 ── 一候鹿角解 · 二候蜩始鳴 · 三候半夏生</div>
+          <p>北回歸線經過台灣的嘉義,夏至正午,當地的人可以站在自己的影子上 ── 那是一年裡僅有的瞬間。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">11</div>
+      <div>
+        <div class="term-detail-name">小暑</div>
+        <div class="term-detail-en">Xiǎo Shǔ · Minor Heat · 黃經 105°</div>
+        <div class="term-detail-body">
+          <p>暑氣開始,但還不到最盛。「小暑大暑,上蒸下煮」 ── 民諺把這段時間形容成一個巨大的蒸籠。</p>
+          <div class="pheno">物候 ── 一候溫風至 · 二候蟋蟀居宇 · 三候鷹始鷙</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">12</div>
+      <div>
+        <div class="term-detail-name">大暑</div>
+        <div class="term-detail-en">Dà Shǔ · Major Heat · 黃經 120°</div>
+        <div class="term-detail-body">
+          <p>一年中最熱的時節。荷花開到最盛,蟬叫到最響。台灣的鳳梨、芒果在這時候進入產季顛峰。</p>
+          <div class="pheno">物候 ── 一候腐草為螢 · 二候土潤溽暑 · 三候大雨時行</div>
+          <p>「腐草為螢」是古人對螢火蟲的解釋 ── 他們以為螢火蟲是腐爛的草變的。其實是螢火蟲的幼蟲在草叢裡羽化,正好在大暑前後。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 秋 ============ -->
+<section class="season-section" id="autumn">
+  <div class="container-narrow">
+    <div class="season-hero reveal">
+      <div class="glyph">秋</div>
+      <div class="en">Qiū · Autumn</div>
+      <p class="desc">
+        從立秋到霜降,六個節氣。太陽從黃經 135° 走到 210°。<br>
+        這是一段「往內收」的時間。葉子變色、空氣轉乾、人開始想念熱湯。秋天的美學是減法 ── 把多餘的水分、多餘的綠、多餘的喧囂,一樣一樣拿掉。
+      </p>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">13</div>
+      <div>
+        <div class="term-detail-name">立秋</div>
+        <div class="term-detail-en">Lì Qiū · The Beginning of Autumn · 黃經 135°</div>
+        <div class="term-detail-body">
+          <p>秋天的入口。實際氣溫往往還很熱(「秋老虎」),但太陽的角度開始變斜,晨昏的光線忽然帶一點黃。</p>
+          <div class="pheno">物候 ── 一候涼風至 · 二候白露降 · 三候寒蟬鳴</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">14</div>
+      <div>
+        <div class="term-detail-name">處暑</div>
+        <div class="term-detail-en">Chǔ Shǔ · End of Heat · 黃經 150°</div>
+        <div class="term-detail-body">
+          <p>「處」是停止、結束。暑氣到此為止。日夜溫差變大,晚上需要薄被。</p>
+          <div class="pheno">物候 ── 一候鷹乃祭鳥 · 二候天地始肅 · 三候禾乃登</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">15</div>
+      <div>
+        <div class="term-detail-name">白露</div>
+        <div class="term-detail-en">Bái Lù · White Dew · 黃經 165°</div>
+        <div class="term-detail-body">
+          <p>清晨的露水變濃、變白。空氣的飽和度到達臨界 ── 過了夜,水氣凝結在草葉上,陽光一照,銀亮銀亮的。</p>
+          <div class="pheno">物候 ── 一候鴻雁來 · 二候玄鳥歸 · 三候群鳥養羞</div>
+          <p>《詩經 · 蒹葭》「白露為霜」寫的就是這個節氣。秋天的相思,從一滴露水開始。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">16</div>
+      <div>
+        <div class="term-detail-name">秋分</div>
+        <div class="term-detail-en">Qiū Fēn · Autumn Equinox · 黃經 180°</div>
+        <div class="term-detail-body">
+          <p>晝夜再次均分。和春分對稱,但情緒相反 ── 春分是往光走,秋分是往暗走。從這天開始,夜晚比白天長。</p>
+          <div class="pheno">物候 ── 一候雷始收聲 · 二候蟄蟲坯戶 · 三候水始涸</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">17</div>
+      <div>
+        <div class="term-detail-name">寒露</div>
+        <div class="term-detail-en">Hán Lù · Cold Dew · 黃經 195°</div>
+        <div class="term-detail-body">
+          <p>露水從白變寒。氣溫明顯下降。北雁南飛、菊花開放、楓葉轉紅 ── 秋天的視覺密度在此時達到頂點。</p>
+          <div class="pheno">物候 ── 一候鴻雁來賓 · 二候雀入大水為蛤 · 三候菊有黃華</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">18</div>
+      <div>
+        <div class="term-detail-name">霜降</div>
+        <div class="term-detail-en">Shuāng Jiàng · Frost's Descent · 黃經 210°</div>
+        <div class="term-detail-body">
+          <p>秋天的最後一個節氣。北方開始有霜。「霜降水返壑,風落木歸山」 ── 一切都在往下走、往內回。</p>
+          <div class="pheno">物候 ── 一候豺乃祭獸 · 二候草木黃落 · 三候蟄蟲咸俯</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 冬 ============ -->
+<section class="season-section" id="winter" style="border-bottom: none;">
+  <div class="container-narrow">
+    <div class="season-hero reveal">
+      <div class="glyph">冬</div>
+      <div class="en">Dōng · Winter</div>
+      <p class="desc">
+        從立冬到大寒,六個節氣。太陽從黃經 225° 走到 300°。<br>
+        最冷,也最安靜。動物冬眠、植物落葉、人縮在屋裡。冬天讓所有外向的生命暫停 ── 但地底下,根還在偷偷生長。
+      </p>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">19</div>
+      <div>
+        <div class="term-detail-name">立冬</div>
+        <div class="term-detail-en">Lì Dōng · The Beginning of Winter · 黃經 225°</div>
+        <div class="term-detail-body">
+          <p>冬天的入口。「立,建始也;冬,終也,萬物收藏也。」收藏是冬天的核心字 ── 把整個夏天累積的東西,一樣樣收起來。</p>
+          <div class="pheno">物候 ── 一候水始冰 · 二候地始凍 · 三候雉入大水為蜃</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">20</div>
+      <div>
+        <div class="term-detail-name">小雪</div>
+        <div class="term-detail-en">Xiǎo Xuě · Minor Snow · 黃經 240°</div>
+        <div class="term-detail-body">
+          <p>開始下雪,但量還不大。中國北方此時氣溫普遍降到 0℃ 以下。</p>
+          <div class="pheno">物候 ── 一候虹藏不見 · 二候天氣上升地氣下降 · 三候閉塞而成冬</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">21</div>
+      <div>
+        <div class="term-detail-name">大雪</div>
+        <div class="term-detail-en">Dà Xuě · Major Snow · 黃經 255°</div>
+        <div class="term-detail-body">
+          <p>雪量明顯增大。山林白頭,河面結冰。古人在此時開始醃製臘味,為冬天儲存蛋白質。</p>
+          <div class="pheno">物候 ── 一候鶡鴠不鳴 · 二候虎始交 · 三候荔挺出</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">22</div>
+      <div>
+        <div class="term-detail-name">冬至</div>
+        <div class="term-detail-en">Dōng Zhì · Winter Solstice · 黃經 270°</div>
+        <div class="term-detail-body">
+          <p>白晝最短的一天。太陽直射南回歸線。冬至過後,陽氣始生 ── 古人說:「冬至一陽生」。這是黑暗中的轉折點。</p>
+          <div class="pheno">物候 ── 一候蚯蚓結 · 二候麋角解 · 三候水泉動</div>
+          <p>南方吃湯圓,北方吃餃子。圓與包,都是把東西收攏成一個小宇宙 ── 像冬至這天的太陽,把整個一年的能量收成一點。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">23</div>
+      <div>
+        <div class="term-detail-name">小寒</div>
+        <div class="term-detail-en">Xiǎo Hán · Minor Cold · 黃經 285°</div>
+        <div class="term-detail-body">
+          <p>「小寒勝大寒,常見不稀罕。」實際上,小寒往往比大寒更冷 ── 因為地表的熱量已經消耗殆盡。</p>
+          <div class="pheno">物候 ── 一候雁北鄉 · 二候鵲始巢 · 三候雉始雊</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="term-detail reveal">
+      <div class="term-detail-num">24</div>
+      <div>
+        <div class="term-detail-name">大寒</div>
+        <div class="term-detail-en">Dà Hán · Major Cold · 黃經 300°</div>
+        <div class="term-detail-body">
+          <p>二十四節氣最後一節。年關將近,天地最冷,然而春天的根已經偷偷在動。「大寒之後,立春接續」 ── 一個圓走完了,新的一圓開始。</p>
+          <div class="pheno">物候 ── 一候雞乳 · 二候征鳥厲疾 · 三候水澤腹堅</div>
+          <p>母雞開始孵蛋,猛禽飛得最快、最遠,湖泊的冰結到最深。極端之後,就是回返。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 結語 ============ -->
+<section class="manifesto" style="border-top: 1px solid var(--paper-shadow);">
+  <div class="container-narrow">
+    <div class="reveal" style="text-align: center;">
+      <span class="label-en" style="display: block; margin-bottom: var(--s-3);">Epilogue · 後記</span>
+      <h3 style="font-size: 2rem; font-weight: 400; margin-bottom: var(--s-4); letter-spacing: 0.1em;">一年,就這樣走完了</h3>
+      <p style="font-size: 1.1rem; line-height: 2; color: var(--ink-soft); max-width: 600px; margin: 0 auto;">
+        二十四個節氣,每一個都是一段小敘事。它們提醒我們:時間不只是手錶上的數字,也是天空的角度、空氣的氣味、土地的溫度。<br><br>
+        願你在每一個節氣裡,都找到一點屬於自己的儀式 ── 哪怕只是抬頭看一眼天色。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 頁尾 ============ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>曆 · Lì</h3>
+      <p>A slow publication on solar terms, weather, food, and the daily life that turns with them.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="index.html#almanac">節氣總覽</a></li>
+        <li><a href="seasons.html">四季專輯</a></li>
+        <li><a href="index.html#featured">特寫</a></li>
+        <li><a href="index.html#fragments">摘抄</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="about.html">關於本刊</a></li>
+        <li><a href="article.html">最新散文</a></li>
+        <li><a href="seasons.html">節氣詳述</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe</h4>
+      <ul>
+        <li><a href="#">電子報</a></li>
+        <li><a href="#">RSS</a></li>
+        <li><a href="https://github.com/">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 曆 · Lì · An almanac in the spirit of slowness.</div>
+    <div><span class="footer-seal">曆</span></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

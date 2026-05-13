@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>曆 · Lì — 二十四節氣編年</title>
+<meta name="description" content="一份關於時令、土地與生活的數位刊物。記錄二十四節氣的天文、物候、農事與日常。">
+<meta name="theme-color" content="#f1e8d6">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23c1452b'/%3E%3Ctext x='50' y='72' font-family='serif' font-size='72' fill='%23f1e8d6' text-anchor='middle' font-weight='600'%3E曆%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ 導航列 ============ -->
+<nav class="nav">
+  <a href="index.html" class="nav-brand">
+    曆
+    <span class="en">Lì · Almanac</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#almanac">節氣</a></li>
+    <li><a href="#featured">特寫</a></li>
+    <li><a href="#fragments">摘抄</a></li>
+    <li><a href="about.html">關於</a></li>
+  </ul>
+</nav>
+
+<!-- ============ 主視覺 ============ -->
+<section class="hero">
+  <div class="hero-sun"></div>
+  <div class="hero-grid">
+    <div class="hero-meta">
+      <div class="hero-meta-block">
+        <span class="label-en">Edition</span>
+        <span class="value">第 二十四 期</span>
+      </div>
+      <div class="hero-meta-block">
+        <span class="label-en">Today</span>
+        <span class="value" data-current-date>—</span>
+      </div>
+      <div class="hero-meta-block">
+        <span class="label-en">Current Term</span>
+        <span class="value" data-current-term>—</span>
+      </div>
+      <div class="hero-meta-block">
+        <span class="label-en">Latitude</span>
+        <span class="value">23° 30′ N</span>
+      </div>
+    </div>
+
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">曆</h1>
+      <div class="hero-subtitle">Lì — Chronicle of the Seasons</div>
+      <div class="hero-tagline">時令 ‧ 物候 ‧ 山川 ‧ 日常</div>
+    </div>
+
+    <div class="hero-poem">
+      春雨驚春清穀天<br>
+      夏滿芒夏暑相連<br>
+      秋處露秋寒霜降<br>
+      冬雪雪冬小大寒
+      <span class="seal">曆</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 引言/宗旨 ============ -->
+<section class="manifesto">
+  <div class="manifesto-grid">
+    <div class="manifesto-label">編者誌</div>
+    <div class="manifesto-text reveal">
+      <p>「曆」是一份慢的刊物。它跟著太陽走,跟著風走,跟著一年裡那二十四個微小而堅定的轉折走。</p>
+
+      <p>在公曆與時鐘把我們訓練得整齊劃一的此刻,我們想留下一條更舊、也更近於泥土的線索 ── 立春時北風尚未退場,雨水落在還未發芽的枝椏上,驚蟄那一聲悶雷讓整座山開始醒來。這些事年年發生,卻年年不同。</p>
+
+      <p>每一期我們挑選一個節氣,寫它的天文意義、它的物候、它在地方裡如何被吃、如何被穿、如何被等待。也寫一些離題的東西 ── 一首詩、一道菜、一場雨在某條街上落下的方式。</p>
+
+      <blockquote class="manifesto-quote">
+        "To everything there is a season, and a time to every purpose under the heaven."<br>
+        <span style="font-style: normal; font-size: 0.85rem; color: var(--ink-faint); letter-spacing: 0.2em;">— Ecclesiastes 3:1</span>
+      </blockquote>
+
+      <p>這裡不販售節氣養生法、也不提供農民曆查詢服務。我們只是想跟你一起,把一年從十二個格子,還原成二十四種光的角度、二十四種空氣的溫度,以及隨之而來的、無數種日常的形狀。</p>
+
+      <p style="text-align: right; font-family: var(--font-display-en); font-style: italic; color: var(--ink-faint); margin-top: var(--s-5);">— 編輯室 · 二〇二六年</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 二十四節氣總覽 ============ -->
+<section class="almanac" id="almanac">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="label-en">The Twenty-Four Terms</span>
+      <h2>二十四節氣</h2>
+      <p class="subtitle">A solar calendar of farming, weather and quiet observation.</p>
+    </div>
+
+    <!-- 春 -->
+    <div class="season-divider reveal">
+      <div class="marker spring">
+        <div class="name">春</div>
+        <span class="en">Spring · 立春至穀雨</span>
+      </div>
+      <div class="marker summer">
+        <div class="name">夏</div>
+        <span class="en">Summer · 立夏至大暑</span>
+      </div>
+      <div class="marker autumn">
+        <div class="name">秋</div>
+        <span class="en">Autumn · 立秋至霜降</span>
+      </div>
+      <div class="marker winter">
+        <div class="name">冬</div>
+        <span class="en">Winter · 立冬至大寒</span>
+      </div>
+    </div>
+
+    <div class="almanac-grid reveal">
+      <!-- Spring -->
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 01</div>
+        <div class="term-name">立春</div>
+        <div class="term-pinyin">Lì Chūn</div>
+        <div class="term-date">約 2 月 4 日</div>
+      </a>
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 02</div>
+        <div class="term-name">雨水</div>
+        <div class="term-pinyin">Yǔ Shuǐ</div>
+        <div class="term-date">約 2 月 19 日</div>
+      </a>
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 03</div>
+        <div class="term-name">驚蟄</div>
+        <div class="term-pinyin">Jīng Zhé</div>
+        <div class="term-date">約 3 月 6 日</div>
+      </a>
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 04</div>
+        <div class="term-name">春分</div>
+        <div class="term-pinyin">Chūn Fēn</div>
+        <div class="term-date">約 3 月 21 日</div>
+      </a>
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 05</div>
+        <div class="term-name">清明</div>
+        <div class="term-pinyin">Qīng Míng</div>
+        <div class="term-date">約 4 月 5 日</div>
+      </a>
+      <a href="seasons.html#spring" class="term" data-season="spring">
+        <div class="term-number">No. 06</div>
+        <div class="term-name">穀雨</div>
+        <div class="term-pinyin">Gǔ Yǔ</div>
+        <div class="term-date">約 4 月 20 日</div>
+      </a>
+
+      <!-- Summer -->
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 07</div>
+        <div class="term-name">立夏</div>
+        <div class="term-pinyin">Lì Xià</div>
+        <div class="term-date">約 5 月 6 日</div>
+      </a>
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 08</div>
+        <div class="term-name">小滿</div>
+        <div class="term-pinyin">Xiǎo Mǎn</div>
+        <div class="term-date">約 5 月 21 日</div>
+      </a>
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 09</div>
+        <div class="term-name">芒種</div>
+        <div class="term-pinyin">Máng Zhòng</div>
+        <div class="term-date">約 6 月 6 日</div>
+      </a>
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 10</div>
+        <div class="term-name">夏至</div>
+        <div class="term-pinyin">Xià Zhì</div>
+        <div class="term-date">約 6 月 21 日</div>
+      </a>
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 11</div>
+        <div class="term-name">小暑</div>
+        <div class="term-pinyin">Xiǎo Shǔ</div>
+        <div class="term-date">約 7 月 7 日</div>
+      </a>
+      <a href="seasons.html#summer" class="term" data-season="summer">
+        <div class="term-number">No. 12</div>
+        <div class="term-name">大暑</div>
+        <div class="term-pinyin">Dà Shǔ</div>
+        <div class="term-date">約 7 月 23 日</div>
+      </a>
+
+      <!-- Autumn -->
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 13</div>
+        <div class="term-name">立秋</div>
+        <div class="term-pinyin">Lì Qiū</div>
+        <div class="term-date">約 8 月 8 日</div>
+      </a>
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 14</div>
+        <div class="term-name">處暑</div>
+        <div class="term-pinyin">Chǔ Shǔ</div>
+        <div class="term-date">約 8 月 23 日</div>
+      </a>
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 15</div>
+        <div class="term-name">白露</div>
+        <div class="term-pinyin">Bái Lù</div>
+        <div class="term-date">約 9 月 8 日</div>
+      </a>
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 16</div>
+        <div class="term-name">秋分</div>
+        <div class="term-pinyin">Qiū Fēn</div>
+        <div class="term-date">約 9 月 23 日</div>
+      </a>
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 17</div>
+        <div class="term-name">寒露</div>
+        <div class="term-pinyin">Hán Lù</div>
+        <div class="term-date">約 10 月 8 日</div>
+      </a>
+      <a href="seasons.html#autumn" class="term" data-season="autumn">
+        <div class="term-number">No. 18</div>
+        <div class="term-name">霜降</div>
+        <div class="term-pinyin">Shuāng Jiàng</div>
+        <div class="term-date">約 10 月 23 日</div>
+      </a>
+
+      <!-- Winter -->
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 19</div>
+        <div class="term-name">立冬</div>
+        <div class="term-pinyin">Lì Dōng</div>
+        <div class="term-date">約 11 月 7 日</div>
+      </a>
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 20</div>
+        <div class="term-name">小雪</div>
+        <div class="term-pinyin">Xiǎo Xuě</div>
+        <div class="term-date">約 11 月 22 日</div>
+      </a>
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 21</div>
+        <div class="term-name">大雪</div>
+        <div class="term-pinyin">Dà Xuě</div>
+        <div class="term-date">約 12 月 7 日</div>
+      </a>
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 22</div>
+        <div class="term-name">冬至</div>
+        <div class="term-pinyin">Dōng Zhì</div>
+        <div class="term-date">約 12 月 22 日</div>
+      </a>
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 23</div>
+        <div class="term-name">小寒</div>
+        <div class="term-pinyin">Xiǎo Hán</div>
+        <div class="term-date">約 1 月 5 日</div>
+      </a>
+      <a href="seasons.html#winter" class="term" data-season="winter">
+        <div class="term-number">No. 24</div>
+        <div class="term-name">大寒</div>
+        <div class="term-pinyin">Dà Hán</div>
+        <div class="term-date">約 1 月 20 日</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 精選散文 ============ -->
+<section class="featured" id="featured">
+  <div class="container">
+    <div class="featured-grid">
+      <div class="featured-visual reveal">
+        <svg viewBox="0 0 400 533" preserveAspectRatio="xMidYMid slice">
+          <!-- 雨 -->
+          <defs>
+            <linearGradient id="rainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f1e8d6" stop-opacity="0.4"/>
+              <stop offset="100%" stop-color="#f1e8d6" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="533" fill="#1a1612"/>
+          <!-- 月 -->
+          <circle cx="290" cy="120" r="55" fill="#b08948" opacity="0.4"/>
+          <circle cx="285" cy="115" r="55" fill="#1a1612"/>
+          <!-- 雨絲 -->
+          <g stroke="#f1e8d6" stroke-width="0.6" opacity="0.5">
+            <line x1="40" y1="50" x2="20" y2="200"/>
+            <line x1="80" y1="80" x2="60" y2="230"/>
+            <line x1="120" y1="40" x2="100" y2="190"/>
+            <line x1="160" y1="100" x2="140" y2="250"/>
+            <line x1="200" y1="60" x2="180" y2="210"/>
+            <line x1="240" y1="90" x2="220" y2="240"/>
+            <line x1="60" y1="180" x2="40" y2="330"/>
+            <line x1="100" y1="220" x2="80" y2="370"/>
+            <line x1="140" y1="280" x2="120" y2="430"/>
+            <line x1="180" y1="320" x2="160" y2="470"/>
+            <line x1="220" y1="240" x2="200" y2="390"/>
+            <line x1="260" y1="280" x2="240" y2="430"/>
+            <line x1="300" y1="220" x2="280" y2="370"/>
+            <line x1="340" y1="180" x2="320" y2="330"/>
+            <line x1="370" y1="260" x2="350" y2="410"/>
+          </g>
+          <!-- 遠山 -->
+          <path d="M0,400 Q80,340 160,380 T320,360 T400,390 L400,533 L0,533 Z" fill="#2a241e"/>
+          <path d="M0,440 Q100,400 200,430 T400,425 L400,533 L0,533 Z" fill="#1a1612"/>
+        </svg>
+      </div>
+
+      <div class="featured-content reveal">
+        <span class="label-en">Featured Essay · No. 005</span>
+        <h3>清明:在最亮的雨裡<br>想起最遠的人</h3>
+        <div class="meta">By 編輯室 · 約 6 分鐘閱讀 · April 5</div>
+        <p class="excerpt">
+          清明是節氣裡少數同時也是節日的。它落在春天最透明的時刻 —— 桐花開了、麥子拔節、布穀鳥開始一聲一聲叫過田埂。古人在這一天去掃墓,不是因為死亡離自己最近,而是因為生命此刻最盛 —— 你必須在草木最旺盛的時候,記得那些已經不在的人……
+        </p>
+        <a href="article.html" class="read-more">繼續閱讀 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 摘抄 / Fragments ============ -->
+<section class="fragments" id="fragments">
+  <div class="container">
+    <div class="fragments-header reveal">
+      <span class="label-en">Fragments · 摘抄</span>
+      <h2>關於時間的句子</h2>
+    </div>
+    <div class="fragments-grid">
+      <div class="fragment reveal reveal-delay-1">
+        <span class="number">01</span>
+        <p class="text">天地玄黃,宇宙洪荒。<br>日月盈昃,辰宿列張。<br>寒來暑往,秋收冬藏。</p>
+        <div class="source">— 千字文 · 周興嗣</div>
+      </div>
+      <div class="fragment reveal reveal-delay-2">
+        <span class="number">02</span>
+        <p class="text">人閒桂花落,<br>夜靜春山空。<br>月出驚山鳥,<br>時鳴春澗中。</p>
+        <div class="source">— 鳥鳴澗 · 王維</div>
+      </div>
+      <div class="fragment reveal reveal-delay-3">
+        <span class="number">03</span>
+        <p class="text">蒹葭蒼蒼,白露為霜。<br>所謂伊人,在水一方。<br>溯洄從之,道阻且長。</p>
+        <div class="source">— 詩經 · 秦風 · 蒹葭</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 札記列表 ============ -->
+<section class="notes">
+  <div class="container">
+    <div class="notes-header reveal">
+      <span class="label-en">Journal · 札記</span>
+      <h2>近期收錄</h2>
+      <p class="subtitle">Short notes, recipes, and field observations.</p>
+    </div>
+
+    <div class="notes-list reveal">
+      <a href="#" class="note">
+        <div class="note-date">May 06, 2026</div>
+        <div class="note-title">
+          立夏:從一鍋筍湯說起
+          <span class="en">On the broth of early summer bamboo</span>
+        </div>
+        <div class="note-meta">飲食 / Food</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Apr 20, 2026</div>
+        <div class="note-title">
+          穀雨:一場為麥子準備的雨
+          <span class="en">A rain that prepares the wheat</span>
+        </div>
+        <div class="note-meta">物候 / Phenology</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Apr 05, 2026</div>
+        <div class="note-title">
+          清明:在最亮的雨裡想起最遠的人
+          <span class="en">The brightest rain, the furthest people</span>
+        </div>
+        <div class="note-meta">特寫 / Featured</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Mar 21, 2026</div>
+        <div class="note-title">
+          春分:晝夜各半,世界忽然平衡
+          <span class="en">Equal day, equal night — a moment of balance</span>
+        </div>
+        <div class="note-meta">天文 / Astronomy</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Mar 06, 2026</div>
+        <div class="note-title">
+          驚蟄:雷聲與蟲鳴的早晨
+          <span class="en">The morning of first thunder</span>
+        </div>
+        <div class="note-meta">物候 / Phenology</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Feb 19, 2026</div>
+        <div class="note-title">
+          雨水:屋簷下的第一場春雨
+          <span class="en">First spring rain under the eaves</span>
+        </div>
+        <div class="note-meta">隨筆 / Essay</div>
+      </a>
+      <a href="#" class="note">
+        <div class="note-date">Feb 04, 2026</div>
+        <div class="note-title">
+          立春:春字的形與意
+          <span class="en">The shape and meaning of "spring"</span>
+        </div>
+        <div class="note-meta">文字 / Etymology</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 頁尾 ============ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>曆 · Lì</h3>
+      <p>A slow publication on solar terms, weather, food, and the daily life that turns with them.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="#almanac">節氣總覽</a></li>
+        <li><a href="seasons.html">四季專輯</a></li>
+        <li><a href="#featured">特寫</a></li>
+        <li><a href="#fragments">摘抄</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="about.html">關於本刊</a></li>
+        <li><a href="article.html">最新散文</a></li>
+        <li><a href="seasons.html">節氣詳述</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe</h4>
+      <ul>
+        <li><a href="#">電子報</a></li>
+        <li><a href="#">RSS</a></li>
+        <li><a href="https://github.com/">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 曆 · Lì · An almanac in the spirit of slowness.</div>
+    <div><span class="footer-seal">曆</span></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
